@@ -10,4 +10,4 @@ The Task View feature in Windows 11 has some room for improvement.
 
 References
 ----------
-[Desktop Window Manager](https://learn.microsoft.com/en-us/windows/win32/api/_dwm/)
+[Desktop Window Manager](https://learn.microsoft.com/en-us/windows/win32/dwm/dwm-overview)
